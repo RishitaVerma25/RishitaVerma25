@@ -1,59 +1,153 @@
-<div align="center">
+<!-- Header banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=200&section=header&text=Hi,%20I'm%20Rishita%20👋&fontSize=42&fontColor=fff&animation=twinkling" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F72585,100:FF8FAB&height=160&section=header&text=Rishita%20Verma&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=CSE%20student%20%C2%B7%20builds%20small%20things%20that%20work&descAlignY=62&descSize=15" width="100%"/>
+<!-- Typing animation -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Web+Development+Enthusiast;Problem+Solver;Security+%26+Tech+Explorer" alt="Typing SVG" />
+  </a>
+</p>
 
-</div>
+<p align="center">
+  Building practical applications, exploring new technologies, and continuously improving my development skills.
+</p>
 
-B.Tech CSE. I write backend logic and frontend layouts, and I'm slowly getting comfortable in the space between them. Most of what's here is stuff I built to learn something specific, not to look impressive.
-
----
-
-### Working with
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-F72585?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-FF8FAB?style=flat-square&logo=javascript&logoColor=1A1A1A)
-![React](https://img.shields.io/badge/React-F72585?style=flat-square&logo=react&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-FF8FAB?style=flat-square&logo=html5&logoColor=1A1A1A)
-![CSS3](https://img.shields.io/badge/CSS3-F72585?style=flat-square&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-FF8FAB?style=flat-square&logo=tailwindcss&logoColor=1A1A1A)
-![Firebase](https://img.shields.io/badge/Firebase-F72585?style=flat-square&logo=firebase&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-FF8FAB?style=flat-square&logo=node.js&logoColor=1A1A1A)
-![Git](https://img.shields.io/badge/Git-F72585?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FF8FAB?style=flat-square&logo=linux&logoColor=1A1A1A)
-![Figma](https://img.shields.io/badge/Figma-FF8FAB?style=flat-square&logo=figma&logoColor=1A1A1A)
-
-</div>
-
-Python and JS are where I'm most comfortable. HTML/CSS and Figma for anything visual. This semester's added Node.js to the mix, so backend's finally starting to feel less like guesswork — Flask before that, mostly learned by building rather than a course.
+<p align="center">
+  <a href="https://github.com/RishitaVerma25"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/rishita-verma-7064b0305"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:rishitaverma821@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
-### A couple of things I've built
+## 👩‍💻 About Me
 
-**[MindSpace](https://github.com/eOzkull/MindSpace)** — Flask app that tracks student burnout from interaction logs over time. Started as a way to practice sentiment analysis, turned into an actual dashboard. Python, Flask, NLTK, some React on top.
+🎓 B.Tech CSE student, interested in **software development, web technologies, and problem solving**.
 
-**[VectorSpace](https://github.com/RishitaVerma25/VectorSpace)** — a browser-based vector/design workspace. Converts images to SVG client-side, syncs to Firebase so nothing's lost between sessions. React, Vite, Tailwind. [Live here](https://vector-space-two.vercel.app).
-
----
-
-### Right now
-
-Working through data structures properly in Python, and trying to get better at connecting backend logic to the frontends I already know how to build. Also want a proper portfolio site up at some point — keep putting it off.
-
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=RishitaVerma25&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F72585&text_color=FFFFFF&icon_color=FF8FAB&border_color=F72585" width="47%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishitaVerma25&layout=compact&hide_border=true&bg_color=0D1117&title_color=F72585&text_color=FFFFFF&border_color=F72585" width="38%"/>
-
-</div>
+- 🔭 Building projects that combine backend logic with thoughtful frontend design
+- 🌱 Currently learning **React.js** and **Node.js**
+- 🧠 Practicing **Data Structures & Algorithms** in Python
+- 🔐 Exploring **fuzzing, static analysis, and responsible vulnerability disclosure**
+- 🐧 Familiar with **Linux** and **Git** fundamentals
+- 🤝 Open to collaboration and internship opportunities
+- ⚡ Motivated by turning ideas into working applications
 
 ---
 
-Open to internships and things worth collaborating on.
-[LinkedIn](https://www.linkedin.com/in/rishita-verma-7064b0305) · [rishitaverma821@gmail.com](mailto:rishitaverma821@gmail.com)
+## 🛠️ Tech Stack
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8FAB,100:F72585&height=80&section=footer" width="100%"/>
+*Technologies I am learning and exploring.*
+
+### 💻 Languages
+
+![Languages](https://skillicons.dev/icons?i=python,js,html,css)
+
+### ⚛️ Frameworks & Libraries
+
+![Frameworks](https://skillicons.dev/icons?i=react,flask,nodejs,express,tailwind)
+
+### 🗄️ Databases
+
+![Databases](https://skillicons.dev/icons?i=firebase)
+
+### 🔧 Tools & Platforms
+
+![Tools](https://skillicons.dev/icons?i=git,github,linux,vscode,figma,vercel)
+
+---
+
+## 🚀 Featured Projects
+
+
+### 🌌 VectorSpace
+
+An interactive **vector workspace and design-token tool** that allows users to create and organize design assets in the browser.
+
+**Tech:** React • Vite • Tailwind CSS • Firebase
+🔗 [Repository](https://github.com/RishitaVerma25/VectorSpace)
+
+---
+
+### 🐞 BugSift *(In Progress)*
+
+A planned **fuzzing and crash-triage platform for C/C++**, using AFL++, ASan/UBSan, and Python automation, aimed at identifying bugs in open-source software and reporting them responsibly.
+
+**Tech:** Python • AFL++ • Linux
+
+---
+
+
+### 🧠 MindSpace
+
+A **Flask-based analytics platform** designed to help understand and track student burnout. Developed as part of my internship.
+
+**Tech:** Python • Flask
+
+---
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="195" src="https://github-readme-stats-fast.vercel.app/api?username=RishitaVerma25&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="195" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=RishitaVerma25&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=RishitaVerma25&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📚 What I'm Learning
+
+| Area | Current Focus |
+| ---- | ------------- |
+| ⚛️ Frontend | React.js & Component Design |
+| 🐍 Programming | Python & JavaScript |
+| 🧠 DSA | Data Structures & Problem Solving |
+| 🔙 Backend | Flask, Node.js & API Development |
+| 🔐 Security | Fuzzing, Static Analysis & Crash Triage |
+| 🎨 Design | Figma & Design-to-Code Workflow |
+| 🌐 Git/GitHub | Collaboration & Open Source |
+
+---
+
+## 🎯 Goals
+
+- 🏗️ Build a **full-stack portfolio** that showcases my design and development skills
+- 🧠 Strengthen **DSA and problem-solving skills**
+- 🌐 Explore **backend frameworks** and integrate them with frontend designs
+- 🐞 Complete **BugSift** and contribute to responsible bug disclosure
+- 🌟 Make meaningful contributions to **open source**
+- 💼 Secure a **software development internship**
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="mailto:rishitaverma821@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/rishita-verma-7064b0305"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/RishitaVerma25"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+---
+
+<p align="center">
+  <i>"I don't just build apps; I build seamless user journeys."</i>
+</p>
+
+<p align="center">
+  ⭐ If you find something useful here, consider giving a repository a star!
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=100&section=footer" />
+</p>
