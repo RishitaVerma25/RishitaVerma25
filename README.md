@@ -70,13 +70,6 @@ An interactive **vector workspace and design-token tool** that allows users to c
 
 ---
 
-### 🐞 BugSift *(In Progress)*
-
-A planned **fuzzing and crash-triage platform for C/C++**, using AFL++, ASan/UBSan, and Python automation, aimed at identifying bugs in open-source software and reporting them responsibly.
-
-**Tech:** Python • AFL++ • Linux
-
----
 
 
 ### 🧠 MindSpace
