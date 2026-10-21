@@ -117,7 +117,6 @@ A **Flask-based analytics platform** designed to help understand and track stude
 - 🏗️ Build a **full-stack portfolio** that showcases my design and development skills
 - 🧠 Strengthen **DSA and problem-solving skills**
 - 🌐 Explore **backend frameworks** and integrate them with frontend designs
-- 🐞 Complete **BugSift** and contribute to responsible bug disclosure
 - 🌟 Make meaningful contributions to **open source**
 - 💼 Secure a **software development internship**
 
