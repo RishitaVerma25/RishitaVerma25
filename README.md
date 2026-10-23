@@ -68,15 +68,6 @@ An interactive **vector workspace and design-token tool** that allows users to c
 **Tech:** React • Vite • Tailwind CSS • Firebase
 🔗 [Repository](https://github.com/RishitaVerma25/VectorSpace)
 
----
-
-
-
-### 🧠 MindSpace
-
-A **Flask-based analytics platform** designed to help understand and track student burnout. Developed as part of my internship.
-
-**Tech:** Python • Flask
 
 ---
 
